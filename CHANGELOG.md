@@ -1,6 +1,9 @@
 # Wyoming Explorer — change log
 
 Newest first. Times are ET.
+## 2026-11-28
+- 09:02 ET: Listings refresh r27: +0 new, -0 sold/off-market, 0 price drops, 0 price changes; bigland/cavefalls/perm refreshed (r27-2026-11-28)
+
 ## 2026-11-26
 - 23:27 ET: Restore 3 big-land listings dropped when Zillow detail pages 403'd
 - 23:24 ET: Listings refresh r26: +0 new, -10 sold/off-market, 10 price drops, 10 price changes; bigland/cavefalls/perm refreshed (r26-2026-11-26)
