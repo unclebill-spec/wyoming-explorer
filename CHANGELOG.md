@@ -1,6 +1,10 @@
 # Wyoming Explorer — change log
 
 Newest first. Times are ET.
+## 2026-12-04
+- 14:26 ET: Webhook refresh 2026-12-04: 4 price drops, 1 price rise (Realtor-confirmed); perm RN jobs refresh
+- 14:26 ET: Webhook refresh 2026-12-04: 4 price drops, 1 price rise (Realtor-confirmed); perm RN jobs refresh
+
 ## 2026-11-30
 - 20:50 ET: Listings refresh r28: +0 new, -0 sold/off-market, 0 price drops, 0 price changes; bigland/cavefalls/perm refreshed (r28-2026-12-01)
 
