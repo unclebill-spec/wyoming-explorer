@@ -1,6 +1,9 @@
 # Wyoming Explorer — change log
 
 Newest first. Times are ET.
+## 2026-12-15
+- 13:55 ET: Weekly sweep 2026-12-15: +0 new, -5 sold/off-market, 3 price drops, 3 price changes; perm RN jobs 125->119; bigland rechecked; cavefalls rechecked (weekly sweep r31-2026-12-15)
+
 ## 2026-12-08
 - 13:46 ET: Weekly sweep 2026-12-08: +0 new, -1 sold/off-market, 0 price drops, 0 price changes; perm RN jobs 122->125; bigland stale (source blocked, old data kept); cavefalls stale (source blocked, old data kept) (weekly sweep r30-2026-12-08)
 
