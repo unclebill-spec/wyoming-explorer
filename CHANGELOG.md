@@ -1,6 +1,10 @@
 # Wyoming Explorer — change log
 
 Newest first. Times are ET.
+
+## 2026-12-16
+- 19:54 ET: Webhook refresh 2026-12-16: 3 price drops; perm RN jobs kept
+
 ## 2026-12-15
 - 13:55 ET: Weekly sweep 2026-12-15: +0 new, -5 sold/off-market, 3 price drops, 3 price changes; perm RN jobs 125->119; bigland rechecked; cavefalls rechecked (weekly sweep r31-2026-12-15)
 
