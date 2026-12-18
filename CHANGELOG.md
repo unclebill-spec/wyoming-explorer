@@ -2,6 +2,9 @@
 
 Newest first. Times are ET.
 
+## 2026-12-18
+- 08:39 ET: Webhook refresh 2026-12-18: 1 sold removed (1309 Overdale Dr, Gillette, 309000); perm RN jobs 119 -> 114
+
 ## 2026-12-16
 - 19:54 ET: Webhook refresh 2026-12-16: 3 price drops; perm RN jobs kept
 
